@@ -16,4 +16,4 @@ Partnerem koła jest Koło Naukowe Informatyków Uniwersytetu Rzeszowskiego.
 
 ## Kontakt
 
-Osoba kontaktowa: dr inż. Przemysław Wiktor Pardel ([ppardel@ans-ns.edu.pl](mailto:ppardel@ans-ns.edu.pl))
+Opiekun naukowy: dr inż. Przemysław Wiktor Pardel ([ppardel@ans-ns.edu.pl](mailto:ppardel@ans-ns.edu.pl))
